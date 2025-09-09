@@ -1,0 +1,25 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.sqlite3
+db.sqlite3
+
+# Virtualenv
+venv/
+env/
+.venv/
+
+# Django / env
+*.env
+.env
+*.local
+
+# Editor / OS
+.vscode/
+.idea/
+*.log
+.DS_Store
+
+# Docker
+**/postgres_data/
